@@ -1,1 +1,3 @@
 Welcome to the ibrowse wiki!
+
+Here is the [[ibrowse API]].
