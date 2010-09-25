@@ -12,7 +12,7 @@
 
 <p>Copyright © 2005-2010 Chandrashekhar Mullaparthi</p>
 
-<p><b>Version:</b> 1.6.0</p>
+<p><b>Version:</b> 2.0.1</p>
 <p><b>Behaviours:</b> <a href="gen_server.html"><tt>gen_server</tt></a>.</p>
 <p><b>Authors:</b> Chandrashekhar Mullaparthi (<a href="mailto:chandrashekhar dot mullaparthi at gmail dot com"><tt>chandrashekhar dot mullaparthi at gmail dot com</tt></a>).</p>
 
@@ -110,61 +110,61 @@
 <h3 class="function"><a name="all_trace_off-0">all_trace_off/0</a></h3>
 <div class="spec">
 
-<p><tt>all_trace_off() -&gt; ok</tt></p>
+<p><tt>all_trace_off() -> ok</tt></p>
 </div><p>Turn Off ALL tracing</p>
 
 <h3 class="function"><a name="code_change-3">code_change/3</a></h3>
 <div class="spec">
-<p><tt>code_change(OldVsn, State, Extra) -&gt; any()</tt></p>
+<p><tt>code_change(OldVsn, State, Extra) -> any()</tt></p>
 </div>
 
 <h3 class="function"><a name="get_config_value-1">get_config_value/1</a></h3>
 
 <div class="spec">
-<p><tt>get_config_value(Key) -&gt; any()</tt></p>
+<p><tt>get_config_value(Key) -> any()</tt></p>
 </div><p>Internal export</p>
 
 <h3 class="function"><a name="get_config_value-2">get_config_value/2</a></h3>
 <div class="spec">
-<p><tt>get_config_value(Key, DefVal) -&gt; any()</tt></p>
+<p><tt>get_config_value(Key, DefVal) -> any()</tt></p>
 </div><p>Internal export</p>
 
 <h3 class="function"><a name="handle_call-3">handle_call/3</a></h3>
 <div class="spec">
-<p><tt>handle_call(Request, From, State) -&gt; any()</tt></p>
+<p><tt>handle_call(Request, From, State) -> any()</tt></p>
 </div>
 
 <h3 class="function"><a name="handle_cast-2">handle_cast/2</a></h3>
 <div class="spec">
-<p><tt>handle_cast(Msg, State) -&gt; any()</tt></p>
+<p><tt>handle_cast(Msg, State) -> any()</tt></p>
 
 </div>
 
 <h3 class="function"><a name="handle_info-2">handle_info/2</a></h3>
 <div class="spec">
-<p><tt>handle_info(Info, State) -&gt; any()</tt></p>
+<p><tt>handle_info(Info, State) -> any()</tt></p>
 </div>
 
 <h3 class="function"><a name="init-1">init/1</a></h3>
 <div class="spec">
-<p><tt>init(X1) -&gt; any()</tt></p>
+<p><tt>init(X1) -> any()</tt></p>
 
 </div>
 
 <h3 class="function"><a name="rescan_config-0">rescan_config/0</a></h3>
 <div class="spec">
-<p><tt>rescan_config() -&gt; any()</tt></p>
+<p><tt>rescan_config() -> any()</tt></p>
 </div><p>Clear current configuration for ibrowse and load from the file ibrowse.conf in the IBROWSE_EBIN/../priv directory. Current configuration is cleared only if the ibrowse.conf file is readable using file:consult/1</p>
 
 <h3 class="function"><a name="rescan_config-1">rescan_config/1</a></h3>
 <div class="spec">
-<p><tt>rescan_config(File) -&gt; any()</tt></p>
+<p><tt>rescan_config(File) -> any()</tt></p>
 
 </div>
 
 <h3 class="function"><a name="send_req-3">send_req/3</a></h3>
 <div class="spec">
-<p><tt>send_req(Url::string(), Headers::<a href="#type-headerList">headerList()</a>, Method::<a href="#type-method">method()</a>) -&gt; <a href="#type-response">response()</a></tt>
+<p><tt>send_req(Url::string(), Headers::<a href="#type-headerList">headerList()</a>, Method::<a href="#type-method">method()</a>) -> <a href="#type-response">response()</a></tt>
 <ul class="definitions"><li><tt><a name="type-headerList">headerList()</a> = [{<a href="#type-header">header()</a>, <a href="#type-value">value()</a>}]</tt></li>
 
 <li><tt><a name="type-header">header()</a> = atom() | string()</tt></li>
@@ -187,7 +187,7 @@
 
 <h3 class="function"><a name="send_req-4">send_req/4</a></h3>
 <div class="spec">
-<p><tt>send_req(Url, Headers, Method::<a href="#type-method">method()</a>, Body::<a href="#type-body">body()</a>) -&gt; <a href="#type-response">response()</a></tt>
+<p><tt>send_req(Url, Headers, Method::<a href="#type-method">method()</a>, Body::<a href="#type-body">body()</a>) -> <a href="#type-response">response()</a></tt>
 
 <ul class="definitions"><li><tt><a name="type-body">body()</a> = [] | string() | binary() | <a href="#type-fun_arity_0">fun_arity_0()</a> | {<a href="#type-fun_arity_1">fun_arity_1()</a>, <a href="#type-initial_state">initial_state()</a>}</tt></li>
 <li><tt><a name="type-initial_state">initial_state()</a> = term()</tt></li>
@@ -200,7 +200,7 @@
 
 <h3 class="function"><a name="send_req-5">send_req/5</a></h3>
 <div class="spec">
-<p><tt>send_req(Url::string(), Headers::<a href="#type-headerList">headerList()</a>, Method::<a href="#type-method">method()</a>, Body::<a href="#type-body">body()</a>, Options::<a href="#type-optionList">optionList()</a>) -&gt; <a href="#type-response">response()</a></tt>
+<p><tt>send_req(Url::string(), Headers::<a href="#type-headerList">headerList()</a>, Method::<a href="#type-method">method()</a>, Body::<a href="#type-body">body()</a>, Options::<a href="#type-optionList">optionList()</a>) -> <a href="#type-response">response()</a></tt>
 
 <ul class="definitions"><li><tt><a name="type-optionList">optionList()</a> = [<a href="#type-option">option()</a>]</tt></li>
 <li><tt><a name="type-option">option()</a> = {max_sessions, integer()} | <br/> {response_format, <a href="#type-response_format">response_format()</a>} | <br/> {stream_chunk_size, integer()} | <br/> {max_pipeline_size, integer()} | <br/> {trace, <a href="#type-boolean">boolean()</a>} | <br/> {is_ssl, <a href="#type-boolean">boolean()</a>} | <br/> {ssl_options, [SSLOpt]} | <br/> {pool_name, atom()} | <br/> {proxy_host, string()} | <br/> {proxy_port, integer()} | <br/> {proxy_user, string()} | <br/> {proxy_password, string()} | <br/> {use_absolute_uri, <a href="#type-boolean">boolean()</a>} | <br/> {basic_auth, {<a href="#type-username">username()</a>, <a href="#type-password">password()</a>}} | <br/> {cookie, string()} | <br/> {content_length, integer()} | <br/> {content_type, string()} | <br/> {save_response_to_file, <a href="#type-srtf">srtf()</a>} | <br/> {stream_to, <a href="#type-stream_to">stream_to()</a>} | <br/> {http_vsn, {MajorVsn, MinorVsn}} | <br/> {host_header, string()} | <br/> {inactivity_timeout, integer()} | <br/> {connect_timeout, integer()} | <br/> {socket_options, Sock_opts} | <br/> {transfer_encoding, {chunked, ChunkSize}} | <br/> {headers_as_is, <a href="#type-boolean">boolean()</a>} | <br/> {give_raw_headers, <a href="#type-boolean">boolean()</a>}</tt></li>
@@ -254,7 +254,7 @@
 
 <h3 class="function"><a name="send_req-6">send_req/6</a></h3>
 <div class="spec">
-<p><tt>send_req(Url, Headers::<a href="#type-headerList">headerList()</a>, Method::<a href="#type-method">method()</a>, Body::<a href="#type-body">body()</a>, Options::<a href="#type-optionList">optionList()</a>, Timeout) -&gt; <a href="#type-response">response()</a></tt>
+<p><tt>send_req(Url, Headers::<a href="#type-headerList">headerList()</a>, Method::<a href="#type-method">method()</a>, Body::<a href="#type-body">body()</a>, Options::<a href="#type-optionList">optionList()</a>, Timeout) -> <a href="#type-response">response()</a></tt>
 
 <ul class="definitions"><li><tt>Timeout = integer() | infinity</tt></li>
 </ul></p>
@@ -263,55 +263,55 @@
 
 <h3 class="function"><a name="send_req_direct-4">send_req_direct/4</a></h3>
 <div class="spec">
-<p><tt>send_req_direct(Conn_pid, Url, Headers, Method) -&gt; any()</tt></p>
+<p><tt>send_req_direct(Conn_pid, Url, Headers, Method) -> any()</tt></p>
 </div><p>Same as send_req/3 except that the first argument is the PID
   returned by spawn_worker_process/2 or spawn_link_worker_process/2</p>
 
 <h3 class="function"><a name="send_req_direct-5">send_req_direct/5</a></h3>
 
 <div class="spec">
-<p><tt>send_req_direct(Conn_pid, Url, Headers, Method, Body) -&gt; any()</tt></p>
+<p><tt>send_req_direct(Conn_pid, Url, Headers, Method, Body) -> any()</tt></p>
 </div><p>Same as send_req/4 except that the first argument is the PID
   returned by spawn_worker_process/2 or spawn_link_worker_process/2</p>
 
 <h3 class="function"><a name="send_req_direct-6">send_req_direct/6</a></h3>
 <div class="spec">
-<p><tt>send_req_direct(Conn_pid, Url, Headers, Method, Body, Options) -&gt; any()</tt></p>
+<p><tt>send_req_direct(Conn_pid, Url, Headers, Method, Body, Options) -> any()</tt></p>
 </div><p>Same as send_req/5 except that the first argument is the PID
   returned by spawn_worker_process/2 or spawn_link_worker_process/2</p>
 
 <h3 class="function"><a name="send_req_direct-7">send_req_direct/7</a></h3>
 <div class="spec">
-<p><tt>send_req_direct(Conn_pid, Url, Headers, Method, Body, Options, Timeout) -&gt; any()</tt></p>
+<p><tt>send_req_direct(Conn_pid, Url, Headers, Method, Body, Options, Timeout) -> any()</tt></p>
 </div><p>Same as send_req/6 except that the first argument is the PID
   returned by spawn_worker_process/2 or spawn_link_worker_process/2</p>
 
 <h3 class="function"><a name="set_dest-3">set_dest/3</a></h3>
 <div class="spec">
-<p><tt>set_dest(Host, Port, T) -&gt; any()</tt></p>
+<p><tt>set_dest(Host, Port, T) -> any()</tt></p>
 
 </div><p>Deprecated. Use set_max_sessions/3 and set_max_pipeline_size/3
   for achieving the same effect.</p>
 
 <h3 class="function"><a name="set_max_pipeline_size-3">set_max_pipeline_size/3</a></h3>
 <div class="spec">
-<p><tt>set_max_pipeline_size(Host::string(), Port::integer(), Max::integer()) -&gt; ok</tt></p>
+<p><tt>set_max_pipeline_size(Host::string(), Port::integer(), Max::integer()) -> ok</tt></p>
 </div><p>Set the maximum pipeline size for each connection to a specific Host:Port.</p>
 
 <h3 class="function"><a name="set_max_sessions-3">set_max_sessions/3</a></h3>
 <div class="spec">
-<p><tt>set_max_sessions(Host::string(), Port::integer(), Max::integer()) -&gt; ok</tt></p>
+<p><tt>set_max_sessions(Host::string(), Port::integer(), Max::integer()) -> ok</tt></p>
 
 </div><p>Set the maximum number of connections allowed to a specific Host:Port.</p>
 
 <h3 class="function"><a name="show_dest_status-0">show_dest_status/0</a></h3>
 <div class="spec">
-<p><tt>show_dest_status() -&gt; any()</tt></p>
+<p><tt>show_dest_status() -> any()</tt></p>
 </div>
 
 <h3 class="function"><a name="show_dest_status-2">show_dest_status/2</a></h3>
 <div class="spec">
-<p><tt>show_dest_status(Host, Port) -&gt; any()</tt></p>
+<p><tt>show_dest_status(Host, Port) -> any()</tt></p>
 
 </div><p>Shows some internal information about load balancing to a
   specified Host:Port. Info about workers spawned using
@@ -320,19 +320,19 @@
 
 <h3 class="function"><a name="spawn_link_worker_process-1">spawn_link_worker_process/1</a></h3>
 <div class="spec">
-<p><tt>spawn_link_worker_process(Url::string()) -&gt; {ok, pid()}</tt></p>
+<p><tt>spawn_link_worker_process(Url::string()) -> {ok, pid()}</tt></p>
 </div><p>Same as spawn_worker_process/1 except the the calling process
   is linked to the worker process which is spawned.</p>
 
 <h3 class="function"><a name="spawn_link_worker_process-2">spawn_link_worker_process/2</a></h3>
 <div class="spec">
-<p><tt>spawn_link_worker_process(Host::string(), Port::integer()) -&gt; {ok, pid()}</tt></p>
+<p><tt>spawn_link_worker_process(Host::string(), Port::integer()) -> {ok, pid()}</tt></p>
 
 </div>
 
 <h3 class="function"><a name="spawn_worker_process-1">spawn_worker_process/1</a></h3>
 <div class="spec">
-<p><tt>spawn_worker_process(Url::string()) -&gt; {ok, pid()}</tt></p>
+<p><tt>spawn_worker_process(Url::string()) -> {ok, pid()}</tt></p>
 </div><p>Creates a HTTP client process to the specified Host:Port which
   is not part of the load balancing pool. This is useful in cases
   where some requests to a webserver might take a long time whereas
@@ -348,29 +348,29 @@
 
 <h3 class="function"><a name="spawn_worker_process-2">spawn_worker_process/2</a></h3>
 <div class="spec">
-<p><tt>spawn_worker_process(Host::string(), Port::integer()) -&gt; {ok, pid()}</tt></p>
+<p><tt>spawn_worker_process(Host::string(), Port::integer()) -> {ok, pid()}</tt></p>
 </div>
 
 <h3 class="function"><a name="start-0">start/0</a></h3>
 <div class="spec">
-<p><tt>start() -&gt; any()</tt></p>
+<p><tt>start() -> any()</tt></p>
 
 </div><p>Starts the ibrowse process without linking. Useful when testing using the shell</p>
 
 <h3 class="function"><a name="start_link-0">start_link/0</a></h3>
 <div class="spec">
-<p><tt>start_link() -&gt; {ok, pid()}</tt></p>
+<p><tt>start_link() -> {ok, pid()}</tt></p>
 </div><p>Starts the ibrowse process linked to the calling process. Usually invoked by the supervisor ibrowse_sup</p>
 
 <h3 class="function"><a name="stop-0">stop/0</a></h3>
 <div class="spec">
-<p><tt>stop() -&gt; any()</tt></p>
+<p><tt>stop() -> any()</tt></p>
 
 </div><p>Stop the ibrowse process. Useful when testing using the shell.</p>
 
 <h3 class="function"><a name="stop_worker_process-1">stop_worker_process/1</a></h3>
 <div class="spec">
-<p><tt>stop_worker_process(Conn_pid::pid()) -&gt; ok</tt></p>
+<p><tt>stop_worker_process(Conn_pid::pid()) -> ok</tt></p>
 </div><p>Terminate a worker process spawned using
   spawn_worker_process/2 or spawn_link_worker_process/2. Requests in
   progress will get the error response <pre>{error, closing_on_request}</pre></p>
@@ -378,37 +378,37 @@
 <h3 class="function"><a name="stream_next-1">stream_next/1</a></h3>
 <div class="spec">
 
-<p><tt>stream_next(Req_id::<a href="#type-req_id">req_id()</a>) -&gt; ok | {error, unknown_req_id}</tt></p>
+<p><tt>stream_next(Req_id::<a href="#type-req_id">req_id()</a>) -> ok | {error, unknown_req_id}</tt></p>
 </div><p>Tell ibrowse to stream the next chunk of data to the
   caller. Should be used in conjunction with the
   <code>stream_to</code> option</p>
 
 <h3 class="function"><a name="terminate-2">terminate/2</a></h3>
 <div class="spec">
-<p><tt>terminate(Reason, State) -&gt; any()</tt></p>
+<p><tt>terminate(Reason, State) -> any()</tt></p>
 
 </div>
 
 <h3 class="function"><a name="trace_off-0">trace_off/0</a></h3>
 <div class="spec">
-<p><tt>trace_off() -&gt; any()</tt></p>
+<p><tt>trace_off() -> any()</tt></p>
 </div><p>Turn tracing off for the ibrowse process</p>
 
 <h3 class="function"><a name="trace_off-2">trace_off/2</a></h3>
 <div class="spec">
-<p><tt>trace_off(Host, Port) -&gt; ok</tt></p>
+<p><tt>trace_off(Host, Port) -> ok</tt></p>
 
 </div><p>Turn tracing OFF for all connections to the specified HTTP
   server.</p>
 
 <h3 class="function"><a name="trace_on-0">trace_on/0</a></h3>
 <div class="spec">
-<p><tt>trace_on() -&gt; any()</tt></p>
+<p><tt>trace_on() -> any()</tt></p>
 </div><p>Turn tracing on for the ibrowse process</p>
 
 <h3 class="function"><a name="trace_on-2">trace_on/2</a></h3>
 <div class="spec">
-<p><tt>trace_on(Host, Port) -&gt; ok</tt>
+<p><tt>trace_on(Host, Port) -> ok</tt>
 
 <ul class="definitions"><li><tt>Host = string()</tt></li>
 <li><tt>Port = integer()</tt></li>
