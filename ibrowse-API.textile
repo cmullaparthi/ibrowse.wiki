@@ -165,7 +165,7 @@
 <li><tt>ResponseBody = string() | {file, Filename}</tt></li>
 <li><tt>Reason = term()</tt></li>
 </ul></p>
-</div><p>This is the basic function to send a HTTP request.
+</div><p>This is the basic function to send a HTTP request. A default timeout value of 30 seconds applies to the request. To specify exact values for timeout handling, see the options <code>inactivity_timeout</code>, <code>connect_timeout</code> or use <a href="#send_req-6">send_req/6</a>.
   The Status return value indicates the HTTP status code returned by the webserver</p>
 
 <h3 class="function"><a name="send_req-4">send_req/4</a></h3>
