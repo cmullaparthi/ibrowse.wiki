@@ -234,6 +234,11 @@
  
   <li> The <code>preserve_chunked_encoding</code> option enables the caller  to receive the raw data stream when the Transfer-Encoding of the server  response is Chunked.
   </li>
+
+<li> The <code>return_raw_request</code> option enables the caller to get the exact request which was sent by ibrowse to the server, along with the response. When this option is used, the response for synchronous requests is a 5-tuple instead of the usual 4-tuple. For asynchronous requests, the calling process gets a message <code>{ibrowse_async_raw_req, Raw_req}</code>. 
+</li>
+
+<li> The <code>basic_auth</code> option works whether you supply it in the 'Header' or 'Options' parameter. The recommended usage is to supply it as part of 'Options'.
   </ul>
  </p>
 
